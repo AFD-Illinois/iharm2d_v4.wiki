@@ -19,6 +19,6 @@ The documentation here and that at the [AFD-Illinois/docs](https://github.com/AF
 
 ## iharm control flow
 
-One can find the control flow in `iharm` [here](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/files/iharm_control_flow.pdf). If a vertex/node has more than one outgoing edge, the chronologically correct order is Red->Green->Blue->Black.
+One can find the control flow in `iharm` [here](https://github.com/AFD-Illinois/iharm2d_v4/blob/main/files/iharm_control_flow.pdf). If a vertex/node has more than one outgoing edge, the chronologically correct order is Red->Green->Blue->Black.
 
 NOTE: The flow chart does not explicitly state all function calls and mention all source files that are called due to limited square footage but the hope is that the flow chart gives a birds-eye view of various steps in `iharm` and proves to be helpful to developers who wish to go in and make changes to the code in their local repo.
