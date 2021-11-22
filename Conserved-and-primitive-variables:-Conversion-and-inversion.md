@@ -14,7 +14,7 @@ The primitive variables vector is,
 
 ![equation](https://latex.codecogs.com/svg.image?%5Cboldsymbol%7BP%7D%5Cequiv(%5Crho,%20u,%20%5Ctilde%7Bu%7D%5Ei,%20B%5Ei)).
 
-where ![equation](https://latex.codecogs.com/svg.image?%5Ctilde%7Bu%7D%5Ei%20=%20%5Cgamma%20v%5Ei). v<sup>i</sup> is defined [here](https://github.com/vedantdhruv96/iharm2d_v4/wiki/Spacetime,-geometry-and-the-grid#31-decomposition-of-spacetime). This was done to increase numerical stability.
+where ![equation](https://latex.codecogs.com/svg.image?%5Ctilde%7Bu%7D%5Ei%20=%20%5Cgamma%20v%5Ei). v<sup>i</sup> is defined [here](https://github.com/AFD-Illinois/iharm2d_v4/wiki/Spacetime,-geometry-and-the-grid#31-decomposition-of-spacetime). This was done to increase numerical stability.
 
 ## Primitives ---> conserved variables (conversion)
 
