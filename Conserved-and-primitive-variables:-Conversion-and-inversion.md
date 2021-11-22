@@ -30,7 +30,7 @@ The conserved variables are analytic functions of the primitives and can be comp
 
 ![equation](https://latex.codecogs.com/svg.image?b%5Ei%20=%20(B%5Ei&plus;b%5Etu%5Ei)/u%5Et),
 
-where Equations (1) and (2) are true because the fluid four velocity is measured w.r.t. a normal observer. Equation (3) is from the [definition of b<sup>µ</sup>](https://github.com/vedantdhruv96/iharm2d_v4/wiki/A-GRMHD-primer), while Equation (4) can be derived from ![equation](https://latex.codecogs.com/svg.image?%5E%7B%5Cstar%7DF%5E%7B%5Cmu%5Cnu%7D%20=%20b%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20-%20b%5E%7B%5Cnu%7Du%5E%7B%5Cmu%7D), which is true in the ideal MHD limit. The function `get_state_vec` found in [phys.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/phys.c) computes the four vectors.
+where Equations (1) and (2) are true because the fluid four velocity is measured w.r.t. a normal observer. Equation (3) is from the [definition of b<sup>µ</sup>](https://github.com/AFD-Illinois/iharm2d_v4/wiki/A-GRMHD-primer), while Equation (4) can be derived from ![equation](https://latex.codecogs.com/svg.image?%5E%7B%5Cstar%7DF%5E%7B%5Cmu%5Cnu%7D%20=%20b%5E%7B%5Cmu%7Du%5E%7B%5Cnu%7D%20-%20b%5E%7B%5Cnu%7Du%5E%7B%5Cmu%7D), which is true in the ideal MHD limit. The function `get_state_vec` found in [phys.c](https://github.com/AFD-Illinois/iharm2d_v4/blob/main/core/phys.c) computes the four vectors.
 
 2. The components of the stress-energy tensor are calculated from the primitives and the four vectors. The conserved variables are evaluated from these.
 
