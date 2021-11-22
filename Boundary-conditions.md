@@ -2,9 +2,9 @@
 
 The typical boundary condition in the radial direction is _outgoing_. This includes,
 
-1. Assigning the primitives in the radial ghost zones to the corresponding value in the nearest physical zone and rescaling by a factor of ![equation](https://latex.codecogs.com/svg.image?%5Csqrt%7B-g%7D%5Ctextrm%7B(boundary)%7D/%5Csqrt%7B-g%7D%5Ctextrm%7B(ghost%20zone)%7D). See `set_bounds` in [bounds.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/bounds.c)
+1. Assigning the primitives in the radial ghost zones to the corresponding value in the nearest physical zone and rescaling by a factor of ![equation](https://latex.codecogs.com/svg.image?%5Csqrt%7B-g%7D%5Ctextrm%7B(boundary)%7D/%5Csqrt%7B-g%7D%5Ctextrm%7B(ghost%20zone)%7D). See `set_bounds` in [bounds.c](https://github.com/AFD-Illinois/iharm2d_v4/blob/main/core/bounds.c)
 
-2. Ensuring there is no radial inflow (see `inflow_check` in [bounds.c](https://github.com/vedantdhruv96/iharm2d_v4/blob/main/core/bounds.c)). This means setting the radial component of u<sup>µ</sup> to zero.
+2. Ensuring there is no radial inflow (see `inflow_check` in [bounds.c](https://github.com/AFD-Illinois/iharm2d_v4/blob/main/core/bounds.c)). This means setting the radial component of u<sup>µ</sup> to zero.
 
 ## Polar boundary conditions
 
