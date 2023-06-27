@@ -96,5 +96,16 @@ The fluid state data contains,
 |`fflag`|Zones where fixup routine failed|`N1`x`N2` array of ints||
 -----------------
 
+One can read the fluid primitives like,
 
-
+```
+prims = np.loadtxt(os.path.join(dumpsdir,'dump_0000{0:04d}'.format(dumpno)),skiprows=1)
+rho = prims[:,0].reshape((n1,n2))
+uu  = prims[:,1].reshape((n1,n2))
+U1  = prims[:,2].reshape((n1,n2))
+U2  = prims[:,3].reshape((n1,n2))
+U3  = prims[:,4].reshape((n1,n2))
+B1  = prims[:,5].reshape((n1,n2))
+B2  = prims[:,6].reshape((n1,n2))
+B3  = prims[:,7].reshape((n1,n2))
+```
