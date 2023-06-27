@@ -39,8 +39,9 @@ The header contains,
 |problem_type|Type of physical problem|string|"torus" in this case|
 |rin|Inner radius of Fishbone-Moncrief torus|double||
 |rmax|Pressure maximum radius of Fishbone-Moncrief torus|double||
-|beta||double||
-|u_jitter||double||
+|beta|Ratio of maximum fluid pressure to maximum magnetic pressure|double|$P_{g}/(b^2/2)$|
+|u_jitter|Perturbation to the fluid internal energy|double||
+
 
 
 
