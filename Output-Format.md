@@ -63,6 +63,15 @@ The header contains,
 |dx1|Logical grid width along X1|double||
 |dx2|Logical grid width along X2|double||
 |`n_dim`|Number of spacetime dimensions|int|4|
+|poly_xt|FMKS coordinate transform parameter|double|Only if FMKS metric|
+|poly_alpha|FMKS coordinate transform parameter|double|Only if FMKS metric|
+|mks_smooth|FMKS coordinate transform parameter|double|Only if FMKS metric|
+|`Rin`|Domain inner edge|double|Only if FMKS/MKS metric|
+|`Rout`|Domain outer edge|double|Only if FMKS/MKS metric|
+|`Rhor`|Event horizon radius|double|Only if FMKS/MKS metric|
+|`Risco`|ISCO radius|double|Only if FMKS/MKS metric|
+|`hslope`|MKS coordinate transformation parameter|double|Only if FMKS/MKS metric|
+|`a`|Black hole spin|double|Only if FMKS/MKS metric|
 
 
 
