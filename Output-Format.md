@@ -55,6 +55,9 @@ The header contains,
 |`fel0`|Initial fraction of internal energy for electrons|double|Only if ELECTRONS were enabled|
 |`tptemin`|Minimum ratio of temperature of protons to electrons|double|Only if ELECTRONS were enabled|
 |`tptemax`|Minimum ratio of temperature of protons to electrons|double|Only if ELECTRONS were enabled|
+|`gam`|Adiabatic index of the fluid|double||
+|`cour`|Courant number|double||
+|`tf`|Final simulation time|double|in code units|
 
 
 
