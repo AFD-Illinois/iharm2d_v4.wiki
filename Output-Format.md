@@ -36,13 +36,16 @@ The header contains,
 | Variable | Description| Type | Notes |
 |----------|------------|------|-------|
 |`mad_type`|Is the simulation SANE (0) or MAD (1)?|int||
-|`problem_type`|Type of physical problem|string|"torus" in this case|
+|problem_type|Type of physical problem|string|"torus" in this case|
 |`rin`|Inner radius of Fishbone-Moncrief torus|double|in code units|
 |`rmax`|Pressure maximum radius of Fishbone-Moncrief torus|double|in code units|
 |`beta`|Ratio of maximum fluid pressure to maximum magnetic pressure|double|$P_{g}/(b^2/2)$|
 |`u_jitter`|Perturbation to the fluid internal energy|double||
 |`VERSION`|Code version|string||
-|||||
+|`has_electrons`|Were electrons enabled?|int||
+|`gridfile`|Grid file name|string||
+|metric|Type of metric|string|Can be MINKOWSKI, MKS or FMKS|
+|reconstruction|Reconstruction scheme|string|Can be LINEAR, WENO or MP5|
 
 
 
