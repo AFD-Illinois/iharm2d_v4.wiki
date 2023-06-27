@@ -108,4 +108,4 @@ B2  = prims[:,6].reshape((n1,n2))
 B3  = prims[:,7].reshape((n1,n2))
 ```
 
-If you'd like to write your own python script to read `iharm2d_v4` and plot output, this page in addition to `files/plot_density.py` should provide a good reference.
+If you would like to write your own python script to read and plot `iharm2d_v4` output, this page in addition to `files/plot_density.py` should prove to be a good reference.
