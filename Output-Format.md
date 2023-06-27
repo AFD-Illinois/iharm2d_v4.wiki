@@ -6,4 +6,23 @@ The goal of this page is to explain the grid file and the fluid dump files that 
 
 ## Grid file format
 
-The grid file contains the grid coordinates, the covariant and contravariant components of the metric, the Jacobian ($\sqrt{-g}$), and the lapse $\big(\alpha\equiv 1/\sqrt{-g^{00}}\big)$. Each column in the grid file corresponds to each of these quantities with the values written in C-like index order. This means that the last index is changing fastest, and in the case of `iharm2d_v4` this corresponds to X2. The slower-changing index corresponds to X1. 
+The grid file contains the grid coordinates, the covariant and contravariant components of the metric, the Jacobian ($\sqrt{-g}$), and the lapse $\big(\alpha\equiv 1/\sqrt{-g^{00}}\big)$. Each column in the grid file corresponds to each of these quantities with the values written in C-like index order. This means that the last index is changing fastest, and in the case of `iharm2d_v4` this corresponds to X2. The slower-changing index corresponds to X1.
+
+If one wants to read the grid file in python, the code would something look like,
+
+```
+grid  = np.loadtxt(os.path.join(dumpsdir,'grid'))
+x     = grid[:,0].reshape((n1,n2))
+z     = grid[:,1].reshape((n1,n2))
+r     = grid[:,2].reshape((n1,n2))
+th    = grid[:,3].reshape((n1,n2))
+x1    = grid[:,4].reshape((n1,n2))
+x2    = grid[:,5].reshape((n1,n2))
+gdet  = grid[:,6].reshape((n1,n2))
+lapse = grid[:,7].reshape((n1,n2))
+gcon  = grid[:,8:24].reshape((n1, n2, ndim, ndim))
+gcov  = grid[:,24:].reshape((n1, n2, ndim, ndim))
+
+```
+
+where `n1` and `n2` are the number of grid zones along X1 and X2 which can be read from the fluid dump header or the simulation compile-time parameter file `parameters.h`.
