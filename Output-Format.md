@@ -1,0 +1,1 @@
+One of the goals of `iharm2d_v4` is to provide users with a GRMHD code that is as similar to production (HARM-based) GRMHD codes (e.g., `iharm3d`) as possible while doing away with several dependencies. Therefore, `iharm2d_v4` writes fluid output to ASCII files (files containing ASCII characters).
