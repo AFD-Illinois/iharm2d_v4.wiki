@@ -88,7 +88,12 @@ The fluid state data contains,
 
 | Variable | Description| Type | Notes |
 |----------|------------|------|-------|
-|p|Primitives|`N1`x`N2`x`n_prim` array of doubles|For vanilla, ideal GRMHD this contains arrays of `RHO`,`UU`,`U1`,`U2`,`U3`,`B1`,`B2`, and `B3`|
+|p|Primitives|`N1`x`N2`x`n_prims` array of doubles|For vanilla, ideal GRMHD this contains arrays of `RHO`,`UU`,`U1`,`U2`,`U3`,`B1`,`B2`, and `B3`|
+|jcon|The 4-current|`N1`x`N2`x`n_dim` array of doubles||
+|gamma|Lorentz factor|`N1`x`N2` array of doubles||
+|divB|Magnetic field divergence values|`N1`x`N2` array of doubles||
+|`fail_save`|Zones where UtoP failed|`N1`x`N2` array of ints|See `u_top.c` to understand failure code|
+|`fflag`|Zones where fixup routine failed|`N1`x`N2` array of ints||
 -----------------
 
 
