@@ -80,7 +80,6 @@ The header (for the torus problem) contains,
 |`dump_cnt`|Dump number|int||
 |`Dtd`|Dump cadence|double|in code units|
 |`Dtf`|Full fluid state cadence|double|Not used presently. Every dump is full fluid state dump|
------------------
 
 ### Fluid state data
 
@@ -94,7 +93,6 @@ The fluid state data contains,
 |divB|Magnetic field divergence values|`N1`x`N2` array of doubles||
 |`fail_save`|Zones where UtoP failed|`N1`x`N2` array of ints|See `u_top.c` to understand failure code|
 |`fflag`|Zones where fixup routine failed|`N1`x`N2` array of ints||
------------------
 
 One can read the fluid primitives like,
 
