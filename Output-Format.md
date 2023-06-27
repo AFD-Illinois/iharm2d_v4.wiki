@@ -46,6 +46,15 @@ The header contains,
 |`gridfile`|Grid file name|string||
 |metric|Type of metric|string|Can be MINKOWSKI, MKS or FMKS|
 |reconstruction|Reconstruction scheme|string|Can be LINEAR, WENO or MP5|
+|`N1`|Number of grid zones along X1|int||
+|`N2`|Number of grid zones along X2|int||
+|`n_prims`|Number of primitives|int|Typically 8 for the vanilla ideal GRMHD problem|
+|`n_prims_passive`|Number of passive primitives|int|Set to 0 for now|
+|`game`|Adiabatic index of electrons|double|Only if ELECTRONS were enabled|
+|`gamp`|Adiabatic index of protons|double|Only if ELECTRONS were enabled|
+|`fel0`|Initial fraction of internal energy for electrons|double|Only if ELECTRONS were enabled|
+|`tptemin`|Minimum ratio of temperature of protons to electrons|double|Only if ELECTRONS were enabled|
+|`tptemax`|Minimum ratio of temperature of protons to electrons|double|Only if ELECTRONS were enabled|
 
 
 
