@@ -26,3 +26,7 @@ gcov  = grid[:,24:].reshape((n1, n2, ndim, ndim))
 ```
 
 where `n1` and `n2` are the number of grid zones along X1 and X2 which can be read from the fluid dump header or the simulation compile-time parameter file `parameters.h`. `ndim` is the number of spacetime dimensions, or equivalently the matrix dimensions of the metric when represented in a coordinate basis, it's value is `4`. `grid` is a numpy array that contains all the data stored in the grid file.
+
+## Dump file format
+
+Just like `iharm3d` (see [this](https://github.com/AFD-Illinois/docs/wiki/GRMHD-Output-Format)), the fluid dump output can be schematically separated into two parts: the header - which in this case if the first line of the ASCII file - and the fluid state data.
