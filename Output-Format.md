@@ -77,7 +77,9 @@ The header contains,
 |`nstep`|Timestep number|int||
 |`dump_cnt`|Dump number|int||
 |`Dtd`|Dump cadence|double|in code units|
-|`Dtf`|Full fluid state cadence|double|Not used currently. Every dump is full fluid state dump|
+|`Dtf`|Full fluid state cadence|double|Not used presently. Every dump is full fluid state dump|
+-----------------
+
 
 
 
