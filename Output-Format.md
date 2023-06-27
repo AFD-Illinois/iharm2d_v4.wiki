@@ -72,6 +72,12 @@ The header contains,
 |`Risco`|ISCO radius|double|Only if FMKS/MKS metric|
 |`hslope`|MKS coordinate transformation parameter|double|Only if FMKS/MKS metric|
 |`a`|Black hole spin|double|Only if FMKS/MKS metric|
+|`t`|Simulation time|double|in code units|
+|`dt`|Timestep|double|in code units|
+|`nstep`|Timestep number|int||
+|`dump_cnt`|Dump number|int||
+|`Dtd`|Dump cadence|double|in code units|
+|`Dtf`|Full fluid state cadence|double|Not used currently. Every dump is full fluid state dump|
 
 
 
