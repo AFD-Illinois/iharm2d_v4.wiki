@@ -58,6 +58,12 @@ The header contains,
 |`gam`|Adiabatic index of the fluid|double||
 |`cour`|Courant number|double||
 |`tf`|Final simulation time|double|in code units|
+|startx1|Logical grid left edge (X1)|double||
+|startx2|Logical grid left edge (X2)|double||
+|dx1|Logical grid width along X1|double||
+|dx2|Logical grid width along X2|double||
+|`n_dim`|Number of spacetime dimensions|int|4|
+
 
 
 
