@@ -11,7 +11,7 @@ The grid file contains the grid coordinates, the covariant and contravariant com
 If one wants to read the grid file in python, the code would something look like,
 
 ```
-grid  = np.loadtxt(os.path.join(dumpsdir,'grid'))
+grid  = numpy.loadtxt(os.path.join(dumpsdir,'grid'))
 x     = grid[:,0].reshape((n1,n2))
 z     = grid[:,1].reshape((n1,n2))
 r     = grid[:,2].reshape((n1,n2))
@@ -25,4 +25,4 @@ gcov  = grid[:,24:].reshape((n1, n2, ndim, ndim))
 
 ```
 
-where `n1` and `n2` are the number of grid zones along X1 and X2 which can be read from the fluid dump header or the simulation compile-time parameter file `parameters.h`.
+where `n1` and `n2` are the number of grid zones along X1 and X2 which can be read from the fluid dump header or the simulation compile-time parameter file `parameters.h`. `ndim` is the number of spacetime dimensions, or equivalently the matrix dimensions of the metric when represented in a coordinate basis, it's value is `4`. `grid` is a numpy array that contains all the data stored in the grid file.
