@@ -31,7 +31,9 @@ where `n1` and `n2` are the number of grid zones along X1 and X2 which can be re
 
 Just like `iharm3d` (see [this](https://github.com/AFD-Illinois/docs/wiki/GRMHD-Output-Format)), the fluid dump output can be schematically separated into two parts: the header - which in this case if the first line of the ASCII file - and the fluid state data.
 
-The header contains,
+### Header
+
+The header (for the torus problem) contains,
 
 | Variable | Description| Type | Notes |
 |----------|------------|------|-------|
@@ -80,8 +82,14 @@ The header contains,
 |`Dtf`|Full fluid state cadence|double|Not used presently. Every dump is full fluid state dump|
 -----------------
 
+### Fluid state data
 
+The fluid state data contains,
 
+| Variable | Description| Type | Notes |
+|----------|------------|------|-------|
+|p|Primitives|`N1`x`N2`x`n_prim` array of doubles|For vanilla, ideal GRMHD this contains arrays of `RHO`,`UU`,`U1`,`U2`,`U3`,`B1`,`B2`, and `B3`|
+-----------------
 
 
 
