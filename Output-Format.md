@@ -30,3 +30,7 @@ where `n1` and `n2` are the number of grid zones along X1 and X2 which can be re
 ## Dump file format
 
 Just like `iharm3d` (see [this](https://github.com/AFD-Illinois/docs/wiki/GRMHD-Output-Format)), the fluid dump output can be schematically separated into two parts: the header - which in this case if the first line of the ASCII file - and the fluid state data.
+
+The header contains,
+
+ 
