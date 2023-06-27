@@ -33,4 +33,14 @@ Just like `iharm3d` (see [this](https://github.com/AFD-Illinois/docs/wiki/GRMHD-
 
 The header contains,
 
- 
+| Variable | Description| Type | Notes |
+|----------|------------|------|-------|
+|mad_type|Is the simulation SANE (0) or MAD (1)?|int||
+|problem_type|Type of physical problem|string|"torus" in this case|
+|rin|Inner radius of Fishbone-Moncrief torus|double||
+|rmax|Pressure maximum radius of Fishbone-Moncrief torus|double||
+|beta||double||
+|u_jitter||double||
+
+
+
